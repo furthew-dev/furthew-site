@@ -375,8 +375,10 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   if (!el) return;
   var parts = (el.getAttribute("data-launch") || "").split("-").map(Number);
   if (parts.length !== 3 || !parts[0]) return;
-  // 9:00 AM Central (UTC-6 in winter) on launch day
-  var launch = Date.UTC(parts[0], parts[1] - 1, parts[2], 15, 0, 0);
+  // 9:00 AM Central on launch day: 14:00 UTC during daylight time, 15:00 UTC otherwise
+  var launch = Date.UTC(parts[0], parts[1] - 1, parts[2], 14, 0, 0);
+  var hour = new Date(launch).toLocaleString("en-US", { timeZone: "America/Chicago", hour: "numeric", hourCycle: "h23" });
+  if (Number(hour) === 8) launch += 36e5;
   var d = document.getElementById("cd-d"), h = document.getElementById("cd-h"), m = document.getElementById("cd-m");
   function tick() {
     var ms = launch - Date.now();

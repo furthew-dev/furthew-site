@@ -1,8 +1,8 @@
 kickstarter:
   url: https://www.kickstarter.com/projects/furthew/ad-valorem-a-real-estate-strategy-game
   label_live: Notify me on Kickstarter
-  sublabel_live: Launching Feb 2, 2027
-  label_soon: "Kickstarter: launching Feb 2, 2027"
+  sublabel_live: Launching Apr 6, 2027
+  label_soon: "Kickstarter: launching Apr 6, 2027"
   sublabel_soon: '"Notify me" link coming soon'
 subscribe:
   show: true
@@ -37,8 +37,8 @@ section_order:
 launch:
   show: true
   heading: Kickstarter launch
-  date: 2027-02-02
-  note: Tuesday, February 2, 2027. Follow us on Facebook and we'll post the moment
+  date: 2027-04-06
+  note: Tuesday, April 6, 2027. Follow us on Facebook and we'll post the moment
     it goes live.
   live_text: Live now!
 how:
@@ -106,16 +106,16 @@ seo:
   title: Ad Valorem | A real estate strategy game by Furthew Entertainment
   description: Ad Valorem is a real estate strategy game for 2 to 8 players. Buy
     property, collect rent, survive Fortuna and sabotage your friends. Coming to
-    Kickstarter February 2, 2027.
+    Kickstarter April 6, 2027.
   share_title: "Ad Valorem: You have to plan to prosper"
   share_description: A real estate strategy game for 2 to 8 players. On the table
-    and on your phone. Coming to Kickstarter February 2, 2027.
+    and on your phone. Coming to Kickstarter April 6, 2027.
   share_image: /og.jpg
 home:
   bio: Games and apps by Matt Parker.
   links:
     - label: Ad Valorem on Kickstarter
-      sublabel: Launches Feb 2, 2027 · Tap Notify me
+      sublabel: Launches Apr 6, 2027 · Tap Notify me
       url: https://www.kickstarter.com/projects/furthew/ad-valorem-a-real-estate-strategy-game
       icon: kickstarter
     - label: Play Ad Valorem Pocket Edition free
