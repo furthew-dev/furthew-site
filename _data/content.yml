@@ -13,9 +13,8 @@ subscribe:
   launch_label: Email me a reminder
   footer_label: Subscribe
 hero:
-  logo: /images/AD VALOREM.png
-  logo_alt: "Ad Valorem logo: a diamond shaped background made of houses with the
-    title Ad Valorem Pocket Edition in front"
+  logo: /images/ad-valorem-title.webp
+  logo_alt: Ad Valorem
   tagline: You have to plan to prosper
   intro: A real estate strategy game for 2 to 8 players. Buy property, collect
     rent, survive Fortuna and sabotage your friends. On the table and on your
@@ -69,15 +68,17 @@ market:
     work for you.
   listings:
     - name: Tiny House
-      image: /tinyhouse.webp
+      image: /images/listing-tinyhouse.webp
     - name: Mansion
-      image: /mansion.webp
+      image: /images/listing-mansion.webp
     - name: Lighthouse
-      image: /lighthouse.webp
+      image: /images/listing-lighthouse.webp
     - name: Castle
-      image: /castle.webp
+      image: /images/listing-castle.webp
 pocket:
   show: true
+  logo: /images/AD VALOREM.png
+  logo_alt: "Ad Valorem Pocket Edition logo: the title in front of a diamond shape made of houses"
   kicker: Ad Valorem Pocket
   heading: Play it on your phone
   points:

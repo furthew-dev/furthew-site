@@ -169,13 +169,13 @@ content:
             - name: launch
               label: Kickstarter countdown
             - name: how
-              label: How it plays (corkboard)
+              label: How it plays (game cards)
             - name: market
               label: On the market (property cards)
             - name: pocket
               label: Play it on your phone
             - name: story
-              label: How it started (notepad)
+              label: How it started
 
       - name: launch
         label: Kickstarter countdown
@@ -200,7 +200,7 @@ content:
             type: string
 
       - name: how
-        label: How it plays (corkboard)
+        label: How it plays (game cards)
         type: object
         fields:
           - name: show
@@ -210,7 +210,7 @@ content:
             label: Heading
             type: string
           - name: notes
-            label: Sticky notes
+            label: Game cards
             type: object
             list:
               collapsible:
@@ -224,7 +224,7 @@ content:
                 label: Text
                 type: text
               - name: color
-                label: Note color
+                label: Card accent color (yellow is gold)
                 type: select
                 options:
                   values: [yellow, pink, blue, green]
@@ -242,8 +242,14 @@ content:
           - name: show
             label: Show this section
             type: boolean
+          - name: logo
+            label: Pocket Edition logo
+            type: image
+          - name: logo_alt
+            label: Logo description (for screen readers)
+            type: string
           - name: kicker
-            label: Small handwritten label
+            label: Small label above the heading
             type: string
           - name: heading
             label: Heading
@@ -297,7 +303,7 @@ content:
             type: string
 
       - name: story
-        label: How it started (notepad)
+        label: How it started
         type: object
         fields:
           - name: show

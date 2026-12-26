@@ -18,8 +18,8 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{{ c.seo.title | escape }}</title>
 <meta name="description" content="{{ c.seo.description | escape }}">
-<meta name="theme-color" content="#aead7f">
-<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#0b0807">
+<meta name="color-scheme" content="dark">
 <link rel="canonical" href="https://furthew.com/ad-valorem/">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://furthew.com/ad-valorem/">
@@ -29,7 +29,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" type="image/png" href="/favicon.png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<link rel="preload" href="/comfortaa-bold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/cinzel-semibold.woff2" as="font" type="font/woff2" crossorigin>
 <style>
 @font-face{font-family:"Comfortaa";src:url(/comfortaa-bold.woff2) format("woff2");font-weight:700;font-display:swap}
 @font-face{font-family:"AV Hand";src:url(/handwriting.woff2) format("woff2");font-display:swap}
@@ -69,10 +69,7 @@ h2{font:700 clamp(1.6rem,5.5vw,2.3rem)/1.15 var(--head);margin:0 0 .4em;letter-s
 
 /* hero */
 .hero{position:relative;background:linear-gradient(var(--wall-dark),var(--wall) 30%,var(--wall) 70%,var(--wall-dark));padding:8px 0 0}
-.hero-grid{display:grid;gap:8px;align-items:center;padding-bottom:28px}
-.poster{width:min(270px,70vw);margin:4px auto 0;background:radial-gradient(circle at 50% 35%,#3a332d,var(--ink) 70%);border:10px solid var(--frame);border-radius:16px;padding:10px 10px 0;box-shadow:0 0 0 2px #dcbd93,var(--shadow);transform:rotate(-1.2deg);overflow:hidden}
 .logo{width:100%;margin:0 auto}
-.hero-copy{text-align:center}
 .tagline{font:400 clamp(1.9rem,8vw,2.8rem)/1.1 var(--hand);margin:.1em 0 .35em;color:var(--ink)}
 .lede{max-width:34ch;margin:0 auto 1.2em;color:var(--ink-soft);font-size:1.05rem}
 .ctas{display:grid;gap:10px;max-width:380px;margin:0 auto}
@@ -91,14 +88,10 @@ h2{font:700 clamp(1.6rem,5.5vw,2.3rem)/1.15 var(--head);margin:0 0 .4em;letter-s
 .btn-sub .sub{display:block;font:400 .78rem/1.2 var(--body);opacity:.85}
 .btn-fb:hover{background:rgba(43,38,34,.06)}
 
-/* desk ledge */
-.ledge{height:26px;background:linear-gradient(var(--cream),var(--cream) 40%,#e6d7bd);border-top:6px solid #e9dcc2;box-shadow:0 6px 0 var(--desk-edge)}
+/* pocket desk */
 .deskboard{background:repeating-linear-gradient(90deg,var(--desk) 0 140px,#cba98d 140px 142px,#d6b79e 142px 300px,#c9a78b 300px 302px);padding:46px 0 54px;position:relative}
 
-/* countdown note */
-.launch{position:relative;max-width:420px;margin:0 auto;background:var(--note-y);padding:26px 22px 22px;border-radius:4px;transform:rotate(-1.5deg);box-shadow:var(--shadow);text-align:center}
-.pin{position:absolute;top:-9px;left:50%;width:20px;height:20px;margin-left:-10px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#ff8f8f,#d93636 60%,#9e1f1f);box-shadow:0 3px 4px rgba(0,0,0,.3)}
-.launch .label{font:400 1.5rem/1 var(--hand);margin:0}
+.launch{position:relative;margin:0 auto;text-align:center}
 .count{display:flex;justify-content:center;gap:14px;margin:12px 0 6px;font-family:var(--head)}
 .count div{min-width:64px}
 .count b{display:block;font-size:2.1rem;line-height:1}
@@ -107,20 +100,9 @@ h2{font:700 clamp(1.6rem,5.5vw,2.3rem)/1.15 var(--head);margin:0 0 .4em;letter-s
 .launch a.remind{display:inline-flex;align-items:center;gap:8px;margin-top:14px;text-decoration:none;font:700 .92rem/1 var(--head);background:var(--ink);color:var(--paper);padding:11px 16px;border-radius:999px;box-shadow:0 3px 0 #000}
 .launch a.remind:hover{background:#000}
 
-/* corkboard */
-.board-sec{padding:56px 0}
-.board{background:
-  radial-gradient(circle at 20% 30%,rgba(255,255,255,.18) 0 2px,transparent 3px) 0 0/23px 19px,
-  radial-gradient(circle at 70% 60%,rgba(120,70,30,.22) 0 1.5px,transparent 2.5px) 0 0/17px 21px,
-  radial-gradient(circle at 40% 80%,rgba(255,240,210,.25) 0 1px,transparent 2px) 0 0/11px 13px,
-  var(--cork);
-  border:14px solid var(--frame);border-radius:10px;box-shadow:inset 0 0 0 2px var(--cork-dark),0 6px 0 #dcbd93,var(--shadow);
-  padding:30px 18px 26px}
-.board h2{text-align:center;background:var(--paper);display:table;margin:0 auto 26px;padding:8px 18px 6px;border-radius:4px;transform:rotate(1deg);box-shadow:0 4px 10px rgba(0,0,0,.15)}
+/* how it plays */
 .notes{display:grid;grid-template-columns:1fr;gap:22px}
 .note{position:relative;padding:24px 18px 18px;border-radius:3px;box-shadow:0 8px 16px rgba(60,30,10,.25)}
-.note.yellow{background:var(--note-y)}.note.pink{background:var(--note-p)}.note.blue{background:var(--note-b)}.note.green{background:var(--note-g)}
-.note:nth-child(4n+1){transform:rotate(-2deg)}.note:nth-child(4n+2){transform:rotate(1.5deg)}.note:nth-child(4n+3){transform:rotate(-1deg)}.note:nth-child(4n){transform:rotate(2deg)}
 .note h3{font:400 1.75rem/1 var(--hand);margin:0 0 .3em}
 .note p{margin:0;font-size:.98rem}
 .win{margin:26px auto 0;max-width:520px;background:var(--paper);padding:16px 18px;border-radius:4px;text-align:center;transform:rotate(-.6deg);box-shadow:0 8px 16px rgba(60,30,10,.22);font-family:var(--head);font-weight:700}
@@ -148,17 +130,6 @@ h2{font:700 clamp(1.6rem,5.5vw,2.3rem)/1.15 var(--head);margin:0 0 .4em;letter-s
 .phone.has-screen .phone-screen img{width:100%;height:auto;display:block}
 .phone-screen .key{font:700 .8rem/1 var(--head);background:var(--gold);color:var(--ink);padding:8px 12px;border-radius:8px;letter-spacing:.12em}
 
-/* story */
-.story{padding:56px 0}
-.notepad{position:relative;max-width:640px;margin:0 auto;background:
-  linear-gradient(90deg,transparent 46px,rgba(214,90,90,.45) 46px 48px,transparent 48px),
-  repeating-linear-gradient(var(--paper) 0 31px,#cfe0ee 31px 32px);
-  padding:36px 22px 32px 62px;border-radius:6px;box-shadow:var(--shadow)}
-.notepad::before{content:"";position:absolute;top:0;left:0;right:0;height:18px;background:var(--plum);border-radius:6px 6px 0 0}
-.notepad h2{font:400 2rem/32px var(--hand);margin:0 0 32px}
-.notepad p{margin:0 0 32px;line-height:32px}
-.notepad .sig{font:400 1.5rem/32px var(--hand);margin:0}
-
 /* footer */
 footer{background:var(--ink);color:var(--cream);padding:34px 0 40px;text-align:center}
 footer img{width:84px;height:84px;margin:0 auto 12px;border-radius:50%;background:#000}
@@ -169,19 +140,111 @@ footer a{color:var(--cream)}
 @media (min-width:720px){
   body{font-size:18px}
   .hero{padding-top:12px}
-  .hero-grid{grid-template-columns:1fr 1.1fr;gap:28px;padding:20px 0 44px}
-  .poster{width:min(380px,100%)}
-  .hero-copy{text-align:left}
-  .lede{margin-left:0}
-  .ctas{margin:0}
   .notes{grid-template-columns:repeat(2,1fr);gap:28px}
-  .board{padding:40px 36px 34px}
   .listings{grid-auto-flow:row;grid-template-columns:repeat(4,1fr);overflow:visible;padding:6px 0 0;margin:0}
   .pocket-card{grid-template-columns:1.4fr 1fr;align-items:center;padding:36px}
-  .notepad{padding-left:72px}
 }
 @media (min-width:1000px){.notes{grid-template-columns:repeat(4,1fr)}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
+
+/* ---------- Tabletop look: matches the trailer (the Pocket section keeps the cartoon look above) ---------- */
+@font-face{font-family:"Cinzel";src:url(/cinzel-semibold.woff2) format("woff2");font-weight:600;font-display:swap}
+@font-face{font-family:"EB Garamond";src:url(/garamond-medium.woff2) format("woff2");font-weight:500;font-display:swap}
+:root{
+  --night:#0b0807; --card:#17110e; --walnut:#2a190f; --ivory:#f4ead9; --sand:#cdbda6;
+  --brass:#d9a860; --brass-lt:#f3d9a4; --brass-dk:#8d6431; --teal:#3fc39a;
+  --title:"Cinzel","Trajan Pro",Georgia,serif; --serif:"EB Garamond",Garamond,Georgia,serif;
+  --bokeh:
+    radial-gradient(circle at 8% 22%,rgba(226,160,98,.16) 0 34px,transparent 37px),
+    radial-gradient(circle at 17% 70%,rgba(87,170,165,.13) 0 24px,transparent 27px),
+    radial-gradient(circle at 88% 18%,rgba(87,170,165,.15) 0 38px,transparent 41px),
+    radial-gradient(circle at 95% 62%,rgba(226,160,98,.14) 0 28px,transparent 31px),
+    radial-gradient(circle at 80% 88%,rgba(226,160,98,.10) 0 20px,transparent 23px);
+}
+body{background:var(--night);color:var(--ivory);font:500 19px/1.55 var(--serif)}
+:focus-visible{outline-color:var(--brass-lt)}
+.film h2{font:600 clamp(1.5rem,4.6vw,2.3rem)/1.2 var(--title);letter-spacing:.08em;text-transform:uppercase;text-align:center;margin:0;color:var(--brass);background:linear-gradient(var(--brass-lt),var(--brass) 60%,#b98440);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.rule{display:block;position:relative;width:min(300px,70%);height:1px;margin:20px auto 34px;background:linear-gradient(90deg,transparent,var(--brass) 20%,var(--brass) 80%,transparent)}
+.rule::before{content:"";position:absolute;left:50%;top:50%;width:11px;height:11px;background:var(--brass-lt);transform:translate(-50%,-50%) rotate(45deg);box-shadow:0 0 12px rgba(243,217,164,.7)}
+.film .kicker{font:600 .85rem/1.3 var(--title);letter-spacing:.2em;text-transform:uppercase;text-align:center;color:var(--teal);max-width:none;margin:0 0 .8em}
+.film .btn,.launch a.remind{font:600 .95rem/1.25 var(--title);letter-spacing:.04em;border-radius:4px}
+
+/* hero */
+.hero{isolation:isolate;background:var(--night);border-bottom:1px solid var(--brass-dk)}
+.hero-bg{position:absolute;inset:0;z-index:-1;overflow:hidden;background:url(/ad-valorem/ad-valorem-hero.jpg) center/cover}
+.hero-bg video{width:100%;height:100%;object-fit:cover;display:block}
+.hero-bg::after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 50% 55%,rgba(11,8,7,.84),rgba(11,8,7,.74) 38%,rgba(11,8,7,.3) 78%),linear-gradient(rgba(11,8,7,.55),transparent 25%,transparent 70%,rgba(11,8,7,.9))}
+.hero .brand{color:var(--ivory);font:600 .95rem/1.1 var(--title);letter-spacing:.03em}
+.hero .top a.fb,.hero .top a.sub-pill{font:600 .82rem/1 var(--title);border-radius:4px;color:var(--ivory);background:rgba(11,8,7,.5);border:1px solid rgba(217,168,96,.5)}
+.hero .top a.fb:hover,.hero .top a.sub-pill:hover{background:rgba(217,168,96,.25)}
+.hero-main{text-align:center;padding:clamp(56px,11vh,120px) 0 clamp(56px,10vh,104px)}
+.hero-main h1{margin:0}
+.hero-main .logo{width:min(860px,100%);filter:drop-shadow(0 4px 18px rgba(0,0,0,.8))}
+.hero .tagline{font:600 clamp(1rem,3.4vw,1.5rem)/1.4 var(--title);letter-spacing:.16em;text-transform:uppercase;color:var(--ivory);margin:26px 0 14px;text-shadow:0 2px 12px #000}
+.hero .lede{max-width:44ch;margin:0 auto 30px;color:var(--ivory);font-size:1.2rem;text-shadow:0 1px 10px #000}
+.hero .ctas{max-width:660px;margin:0 auto;gap:14px}
+.hero .btn{background:rgba(11,8,7,.78);color:var(--ivory);border:1px solid rgba(217,168,96,.65);box-shadow:none;min-height:60px}
+.hero .btn:hover{background:rgba(217,168,96,.22);box-shadow:none}
+.hero .btn-ks{background:linear-gradient(var(--brass-lt),var(--brass) 55%,#bb863f);color:#201307;border-color:var(--brass-lt);box-shadow:0 6px 26px rgba(217,168,96,.3)}
+.hero .btn-ks:hover{background:linear-gradient(#ffe9bd,#e6b770 55%,#c89249);box-shadow:0 6px 32px rgba(217,168,96,.5)}
+.hero .btn .sub{font:500 .95rem/1.25 var(--serif);letter-spacing:0;opacity:.9}
+
+/* countdown */
+.launch-sec{padding:72px 0;background:var(--bokeh),linear-gradient(var(--night),#120c0a)}
+.launch-sec .launch{max-width:640px;background:none;padding:0;transform:none;box-shadow:none;border-radius:0}
+.launch-sec .count{gap:0;margin:0 0 20px;font-family:var(--title)}
+.launch-sec .count div{min-width:0;flex:1;max-width:170px;padding:4px 8px}
+.launch-sec .count div+div{border-left:1px solid var(--brass-dk)}
+.launch-sec .count b{font-size:clamp(2.6rem,11vw,4.2rem);font-weight:600;color:var(--brass-lt)}
+.launch-sec .count span{color:var(--sand);font-size:.8rem;letter-spacing:.16em}
+.launch-sec p.small{color:var(--sand);font-size:1.1rem;max-width:44ch;margin:0 auto}
+.launch-sec a.remind{margin-top:24px;padding:15px 22px;background:none;color:var(--brass-lt);border:1px solid var(--brass);box-shadow:none}
+.launch-sec a.remind:hover{background:rgba(217,168,96,.18)}
+
+/* how it plays: game cards on a walnut table */
+.table-sec{padding:76px 0;background:
+  radial-gradient(ellipse at 50% 35%,rgba(255,176,92,.16),transparent 62%),
+  repeating-linear-gradient(1.2deg,rgba(0,0,0,.16) 0 2px,transparent 2px 9px,rgba(255,190,120,.03) 9px 11px,transparent 11px 23px),
+  linear-gradient(#1b100a,var(--walnut) 45%,#1b100a);
+  border-top:1px solid #3d2616;border-bottom:1px solid #3d2616}
+.film .note{--accent:var(--brass);background:linear-gradient(160deg,#211814,var(--card) 60%);color:var(--ivory);border-radius:12px;padding:34px 24px 30px;text-align:center;transform:none;box-shadow:0 0 0 1px #000,0 18px 34px rgba(0,0,0,.6)}
+.film .note::before{content:"";position:absolute;inset:8px;border:1px solid var(--accent);border-radius:7px;opacity:.75;pointer-events:none}
+.film .note::after{content:"";display:block;order:-1;width:12px;height:12px;margin:20px auto 0;background:var(--accent);transform:rotate(45deg)}
+.film .note.yellow{--accent:#d9a860}.film .note.pink{--accent:#e0675a}.film .note.blue{--accent:#6db4c9}.film .note.green{--accent:#3fc39a}
+.film .note h3{font:600 1.2rem/1.25 var(--title);letter-spacing:.04em;color:var(--accent);margin:0 0 .6em}
+.film .note p{font-size:1.1rem;line-height:1.45}
+.lede,.film p,.film small{text-wrap:balance}
+.film .win{background:none;box-shadow:none;transform:none;max-width:620px;margin-top:44px;padding:0;font:600 1.2rem/1.4 var(--title);color:var(--brass-lt)}
+.film .win small{font:500 1.1rem/1.5 var(--serif);color:var(--sand);margin-top:8px}
+
+/* listings */
+.film.market{padding:76px 0 84px;background:var(--bokeh),linear-gradient(#120c0a,var(--night))}
+.film .market-head{margin-bottom:34px}
+.film .market-head .rule{margin-bottom:22px}
+.film .market-head .kicker{max-width:none;margin:0 0 .8em;color:var(--teal)}
+.film .market-head p:last-child{color:var(--sand);font-size:1.15rem}
+.film .listing{background:linear-gradient(160deg,#211814,var(--card) 60%);border:1px solid var(--brass-dk);border-radius:12px;padding:12px 12px 18px;box-shadow:0 18px 34px rgba(0,0,0,.55)}
+.film .listing img{background:none;box-shadow:none;border-radius:8px}
+.film .listing figcaption{font:600 1.05rem/1.2 var(--title);letter-spacing:.04em;color:var(--brass-lt);margin-top:14px}
+
+/* pocket: deliberately bright and cartoonish */
+.pocket{color:var(--ink);font:400 17px/1.6 var(--body);border-top:12px solid var(--frame);border-bottom:12px solid var(--frame)}
+.pocket-logo{width:210px;margin:0 0 18px;background:radial-gradient(circle at 50% 35%,#3a332d,var(--ink) 70%);border:8px solid var(--frame);border-radius:16px;box-shadow:0 0 0 2px #dcbd93,var(--shadow);transform:rotate(-2deg);height:118px;object-fit:cover}
+
+/* story */
+.film.story{padding:80px 0 88px;background:var(--bokeh),var(--night)}
+.story-text{max-width:620px;margin:0 auto;text-align:center;font-size:1.25rem;line-height:1.6}
+.story-text p{margin:0 0 1.1em}
+.story-text .sig{font:600 1rem/1.4 var(--title);letter-spacing:.08em;color:var(--brass);margin:1.6em 0 0}
+
+footer{background:#060404;border-top:1px solid var(--brass-dk)}
+footer p{font-size:1rem}
+.foot-links{font:600 .92rem/1.2 var(--title)}
+
+@media (min-width:600px){.hero .ctas{grid-template-columns:1fr 1fr}}
+@media (min-width:720px){.pocket{font-size:18px}.film .listings{gap:20px}}
+@media (max-width:719px){:root{--bokeh:radial-gradient(circle at 96% 8%,rgba(87,170,165,.13) 0 20px,transparent 22px),radial-gradient(circle at 3% 92%,rgba(226,160,98,.13) 0 26px,transparent 28px)}.hero-bg::after{background:linear-gradient(rgba(11,8,7,.62),rgba(11,8,7,.72) 45%,rgba(11,8,7,.9))}.film .listings{margin:0 -16px}}
+@media (prefers-reduced-motion:reduce){.hero-bg video{display:none}}
 </style>
 <!-- Meta Pixel Code -->
 <script>
@@ -207,7 +270,10 @@ src="https://www.facebook.com/tr?id=2889180588007360&ev=PageView&noscript=1"
 height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <!-- End Google Tag Manager (noscript) -->
 
-<header class="hero">
+<header class="hero film">
+  <div class="hero-bg" aria-hidden="true">
+    <video autoplay muted loop playsinline preload="auto" tabindex="-1" poster="/ad-valorem/ad-valorem-hero.jpg"><source src="/ad-valorem/ad-valorem-hero.mp4" type="video/mp4"></video>
+  </div>
   <div class="wrap">
     <nav class="top" aria-label="Site">
       <a class="brand" href="/"><img src="{{ c.brand.logo }}" alt="" width="38" height="38"><span>{{ c.brand.name | escape }}</span></a>
@@ -218,10 +284,8 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         {%- endif %}
       </div>
     </nav>
-    <div class="hero-grid">
-      <div class="poster"><img class="logo" src="{{ c.hero.logo }}" alt="{{ c.hero.logo_alt | escape }}" width="720" height="644"></div>
-      <div class="hero-copy">
-        <h1 class="sr-only">Ad Valorem</h1>
+    <div class="hero-main">
+        <h1><img class="logo" src="{{ c.hero.logo }}" alt="{{ c.hero.logo_alt | escape }}" width="1200" height="147"></h1>
         <p class="tagline">{{ c.hero.tagline | escape }}</p>
         <p class="lede">{{ c.hero.intro | escape }}</p>
         <div class="ctas">
@@ -239,21 +303,18 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           <a class="btn btn-demo" href="{{ c.brand.demo_url }}" target="_blank" rel="noopener"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M8 5v14l11-7L8 5Z"/></svg> {{ c.hero.demo_label | escape }}</a>
           <a class="btn btn-fb" href="{{ c.brand.facebook_url }}" target="_blank" rel="noopener"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M13.5 22v-8h2.7l.4-3.2h-3.1V8.8c0-.9.3-1.6 1.6-1.6h1.7V4.3c-.3 0-1.3-.1-2.5-.1-2.5 0-4.2 1.5-4.2 4.3v2.3H7.4V14h2.7v8h3.4Z"/></svg> {{ c.hero.facebook_label | escape }}</a>
         </div>
-      </div>
     </div>
   </div>
-  <div class="ledge" aria-hidden="true"></div>
 </header>
 
 <main>
 {%- for section in c.section_order %}
 
 {%- if section == "launch" and c.launch.show %}
-  <section class="deskboard" id="launch" aria-labelledby="launch-title">
+  <section class="launch-sec film" id="launch" aria-labelledby="launch-title">
     <div class="wrap">
       <div class="launch">
-        <span class="pin" aria-hidden="true"></span>
-        <h2 class="label" id="launch-title">{{ c.launch.heading | escape }}</h2>
+        <h2 id="launch-title">{{ c.launch.heading | escape }}</h2><span class="rule" aria-hidden="true"></span>
         <div class="count" id="count" data-launch="{{ c.launch.date | date: '%Y-%m-%d' }}" data-live="{{ c.launch.live_text | escape }}">
           <div><b id="cd-d">--</b><span>days</span></div>
           <div><b id="cd-h">--</b><span>hours</span></div>
@@ -268,10 +329,9 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   </section>
 
 {%- elsif section == "how" and c.how.show %}
-  <section class="board-sec" aria-labelledby="how-title">
+  <section class="table-sec film" aria-labelledby="how-title">
     <div class="wrap">
-      <div class="board">
-        <h2 id="how-title">{{ c.how.heading | escape }}</h2>
+        <h2 id="how-title">{{ c.how.heading | escape }}</h2><span class="rule" aria-hidden="true"></span>
         <div class="notes">
           {%- for n in c.how.notes %}
           <article class="note {{ n.color | default: 'yellow' }}"><h3>{{ n.title | escape }}</h3><p>{{ n.text | escape }}</p></article>
@@ -280,16 +340,15 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         {%- if c.how.win_title and c.how.win_title != "" %}
         <p class="win">{{ c.how.win_title | escape }}<small>{{ c.how.win_text | escape }}</small></p>
         {%- endif %}
-      </div>
     </div>
   </section>
 
 {%- elsif section == "market" and c.market.show %}
-  <section class="market" aria-labelledby="market-title">
+  <section class="market film" aria-labelledby="market-title">
     <div class="wrap">
       <div class="market-head">
         <p class="kicker">{{ c.market.kicker | escape }}</p>
-        <h2 id="market-title">{{ c.market.heading | escape }}</h2>
+        <h2 id="market-title">{{ c.market.heading | escape }}</h2><span class="rule" aria-hidden="true"></span>
         <p>{{ c.market.intro | escape }}</p>
       </div>
       <div class="listings">
@@ -301,10 +360,13 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   </section>
 
 {%- elsif section == "pocket" and c.pocket.show %}
-  <section class="deskboard" aria-labelledby="pocket-title">
+  <section class="deskboard pocket" aria-labelledby="pocket-title">
     <div class="wrap">
       <div class="pocket-card">
         <div>
+          {%- if c.pocket.logo and c.pocket.logo != "" %}
+          <img class="pocket-logo" src="{{ c.pocket.logo }}" alt="{{ c.pocket.logo_alt | escape }}" width="1000" height="1000" loading="lazy">
+          {%- endif %}
           <p class="kicker">{{ c.pocket.kicker | escape }}</p>
           <h2 id="pocket-title">{{ c.pocket.heading | escape }}</h2>
           <ul>
@@ -323,7 +385,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         {%- else %}
         <div class="phone" aria-hidden="true">
           <div class="phone-screen">
-            <img class="mini" src="{{ c.hero.logo }}" alt="" width="720" height="644" loading="lazy">
+            <img class="mini" src="{{ c.pocket.logo }}" alt="" width="720" height="644" loading="lazy">
             <span class="key">{{ c.pocket.room_key | escape }}</span>
           </div>
         </div>
@@ -333,10 +395,10 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   </section>
 
 {%- elsif section == "story" and c.story.show %}
-  <section class="story" aria-labelledby="story-title">
+  <section class="story film" aria-labelledby="story-title">
     <div class="wrap">
-      <div class="notepad">
-        <h2 id="story-title">{{ c.story.heading | escape }}</h2>
+      <div class="story-text">
+        <h2 id="story-title">{{ c.story.heading | escape }}</h2><span class="rule" aria-hidden="true"></span>
         {%- for p in c.story.paragraphs %}
         <p>{{ p | escape }}</p>
         {%- endfor %}
