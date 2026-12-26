@@ -123,11 +123,12 @@ home:
       sublabel: Runs in your phone's browser
       url: https://furthew-dev.github.io/ad-valorem-pocket/
       icon: controller
+      image: /images/ad-valorem-pocket-icon.webp
     - label: About Ad Valorem
       sublabel: The real estate strategy game for 2 to 8 players
       url: /ad-valorem/
       icon: game
-      image: /images/AD VALOREM.png
+      image: /images/ad-valorem-logo-icon.webp
     - label: Crumb Ledger dev blog
       sublabel: A new app in the works
       url: ""

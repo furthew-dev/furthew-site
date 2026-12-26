@@ -16,8 +16,8 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{{ h.seo_title | default: c.brand.name | escape }}</title>
 <meta name="description" content="{{ h.seo_description | escape }}">
-<meta name="theme-color" content="#aead7f">
-<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#0b0807">
+<meta name="color-scheme" content="dark">
 <link rel="canonical" href="https://furthew.com/">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://furthew.com/">
@@ -26,88 +26,96 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <meta property="og:image" content="https://furthew.com{{ c.seo.share_image }}">
 <link rel="icon" type="image/png" href="/favicon.png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<link rel="preload" href="/comfortaa-bold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/cinzel-semibold.woff2" as="font" type="font/woff2" crossorigin>
 <style>
-@font-face{font-family:"Comfortaa";src:url(/comfortaa-bold.woff2) format("woff2");font-weight:700;font-display:swap}
-@font-face{font-family:"AV Hand";src:url(/handwriting.woff2) format("woff2");font-display:swap}
+@font-face{font-family:"Cinzel";src:url(/cinzel-semibold.woff2) format("woff2");font-weight:600;font-display:swap}
+@font-face{font-family:"EB Garamond";src:url(/garamond-medium.woff2) format("woff2");font-weight:500;font-display:swap}
+/* Same look as the Ad Valorem page */
 :root{
-  --wall:#c2c186; --wall-dark:#aead7f; --wall-deep:#8f8e5f;
-  --desk:#d0b096; --desk-dark:#9c8572; --desk-edge:#655346;
-  --paper:#fbf6ea; --cream:#f3e9d4; --ink:#2b2622; --ink-soft:#5a4f45;
-  --gold-deep:#a9814f; --plum:#625467; --note-y:#fbe58a;
-  --shadow:0 2px 0 rgba(43,38,34,.08),0 10px 24px rgba(43,38,34,.16);
-  --hand:"AV Hand","Comic Sans MS","Bradley Hand",cursive;
-  --head:"Comfortaa",ui-rounded,"Arial Rounded MT Bold",system-ui,sans-serif;
-  --body:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+  --night:#0b0807; --card:#17110e; --ivory:#f4ead9; --sand:#cdbda6;
+  --brass:#d9a860; --brass-lt:#f3d9a4; --brass-dk:#8d6431; --teal:#3fc39a;
+  --title:"Cinzel","Trajan Pro",Georgia,serif; --serif:"EB Garamond",Garamond,Georgia,serif;
 }
 *{box-sizing:border-box}
-html{-webkit-text-size-adjust:100%}
-body{margin:0;min-height:100vh;display:flex;flex-direction:column;color:var(--ink);font:400 17px/1.5 var(--body);overflow-x:hidden;
-  background:linear-gradient(var(--wall-dark),var(--wall) 22%,var(--wall) 78%,var(--wall-dark))}
+html{-webkit-text-size-adjust:100%;background:var(--night)}
+body{margin:0;min-height:100vh;display:flex;flex-direction:column;color:var(--ivory);font:500 19px/1.45 var(--serif);overflow-x:hidden}
 a{color:inherit}
 img{display:block;max-width:100%}
-:focus-visible{outline:3px solid var(--plum);outline-offset:3px;border-radius:10px}
+:focus-visible{outline:3px solid var(--brass-lt);outline-offset:3px;border-radius:6px}
 
-main{flex:1;width:100%;max-width:520px;margin:0 auto;padding:44px 16px 48px}
+/* trailer still behind everything */
+.scene{position:fixed;inset:0;z-index:-1;background:var(--night) url(/images/bg-home.jpg) 50% 30%/cover}
+.scene::after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse 50% 90% at 50% 45%,rgba(11,8,7,.78),rgba(11,8,7,.58) 60%,rgba(11,8,7,.2)),linear-gradient(rgba(11,8,7,.35),transparent 30%,transparent 65%,rgba(11,8,7,.85))}
 
-/* profile */
-.me{text-align:center;margin-bottom:28px}
-.avatar{width:96px;height:96px;margin:0 auto 14px;border-radius:50%;overflow:hidden;background:var(--ink);
-  box-shadow:0 0 0 4px var(--paper),0 8px 18px rgba(43,38,34,.25)}
+main{flex:1;width:100%;max-width:592px;margin:0 auto;padding:48px 16px 52px}
+
+/* studio */
+.me{text-align:center;margin-bottom:32px}
+.avatar{width:104px;height:104px;margin:0 auto 18px;border-radius:50%;overflow:hidden;box-shadow:0 0 0 1px var(--night),0 0 0 3px var(--brass),0 12px 30px rgba(0,0,0,.6)}
 .avatar img{width:100%;height:100%;object-fit:cover}
-h1{font:700 clamp(1.45rem,6vw,1.75rem)/1.2 var(--head);margin:0 0 .25em;letter-spacing:-.01em}
-.bio{font:400 1.35rem/1.2 var(--hand);color:var(--ink-soft);margin:0}
+h1{font:600 clamp(1.5rem,6.4vw,2.15rem)/1.2 var(--title);letter-spacing:.03em;margin:0 0 .25em;color:var(--brass-lt);text-shadow:0 2px 14px #000}
+.bio{font-size:1.15rem;color:var(--ivory);margin:0;text-shadow:0 1px 10px #000}
 
-/* links */
+/* links: game cards with the inset foil border */
 .links{list-style:none;margin:0;padding:0;display:grid;gap:14px}
-.link{position:relative;display:flex;align-items:center;gap:14px;min-height:68px;padding:10px 18px 10px 10px;
-  background:var(--paper);border:2px solid var(--ink);border-radius:18px;text-decoration:none;
-  box-shadow:0 4px 0 var(--desk-edge);transition:transform .15s ease,box-shadow .15s ease}
-a.link:hover{transform:translateY(-2px);box-shadow:0 6px 0 var(--desk-edge)}
-a.link:active{transform:translateY(2px);box-shadow:0 2px 0 var(--desk-edge)}
-.chip{flex:none;width:46px;height:46px;border-radius:12px;display:grid;place-items:center;background:var(--ink);color:var(--paper)}
-.chip.pic{background:var(--ink);overflow:hidden;padding:0}
+.link{position:relative;display:flex;align-items:center;gap:18px;min-height:112px;padding:14px 20px 14px 16px;
+  background:linear-gradient(160deg,#241a15,var(--card) 60%);border-radius:10px;text-decoration:none;
+  box-shadow:0 0 0 1px #000,0 14px 30px rgba(0,0,0,.55);transition:background-color .15s ease}
+.link::before{content:"";position:absolute;inset:5px;border:1px solid var(--brass-dk);border-radius:6px;pointer-events:none;transition:border-color .15s ease}
+a.link:hover::before{border-color:var(--brass-lt)}
+a.link:hover .arrow{opacity:1}
+.chip{flex:none;width:84px;height:84px;border-radius:6px;display:grid;place-items:center;color:var(--brass);background:#0e0a09}
+.chip svg{width:34px;height:34px}
+.chip.pic{overflow:hidden}
 .chip.pic img{width:100%;height:100%;object-fit:cover}
-.ic-kickstarter{background:#05ce78;color:#05301d}
-.ic-play,.ic-controller{background:var(--plum)}
-.ic-blog{background:var(--gold-deep)}
-.ic-facebook{background:#1877f2}
 .txt{flex:1;min-width:0;display:flex;flex-direction:column}
-.label{font:700 1rem/1.25 var(--head)}
-.sub{font-size:.86rem;color:var(--ink-soft);line-height:1.3;margin-top:2px}
-.arrow{flex:none;opacity:.45}
+.label{font:600 1.08rem/1.25 var(--title);letter-spacing:.02em;color:var(--ivory)}
+.sub{font-size:1.05rem;color:var(--sand);line-height:1.3;margin-top:4px}
+.arrow{flex:none;color:var(--brass);opacity:.7}
 
-/* featured first link */
-.link.feature{min-height:88px}
-.link.feature .chip{width:62px;height:62px;border-radius:14px}
-.link.feature .chip svg{width:28px;height:28px}
-.link.feature .label{font-size:1.15rem}
+/* first link: polished brass */
+.link.feature{background:linear-gradient(var(--brass-lt),var(--brass) 55%,#bb863f);box-shadow:0 0 0 1px #000,0 10px 34px rgba(217,168,96,.28)}
+.link.feature::before{border-color:rgba(32,19,7,.45)}
+a.link.feature:hover{background:linear-gradient(#ffe9bd,#e6b770 55%,#c89249)}
+a.link.feature:hover::before{border-color:#201307}
+.link.feature .chip:not(.pic){background:#201307;color:var(--brass-lt)}
+.link.feature .label{font-size:1.2rem;color:#201307}
+.link.feature .sub{color:#3a240e}
+.link.feature .arrow{color:#201307}
 
 /* coming soon */
-.link.soon{border-style:dashed;border-color:var(--ink-soft);box-shadow:none;background:rgba(251,246,234,.6)}
-.link.soon .chip{opacity:.75}
-.tag{position:absolute;top:-11px;right:14px;background:var(--note-y);font:400 1.05rem/1 var(--hand);padding:5px 10px 4px;
-  border-radius:3px;transform:rotate(3deg);box-shadow:0 3px 6px rgba(43,38,34,.18)}
+.link.soon{background:rgba(23,17,14,.82);min-height:92px}
+.link.soon::before{border-color:rgba(141,100,49,.45)}
+.link.soon .chip{height:64px;color:var(--brass-dk)}
+.link.soon .label{color:var(--sand)}
+.tag{order:3;flex:none;font-size:1rem;color:var(--teal)}
 
-/* social circles */
-.socials{list-style:none;margin:28px 0 0;padding:0;display:flex;justify-content:center;gap:16px}
-.social{display:grid;place-items:center;width:54px;height:54px;border-radius:50%;background:var(--paper);color:var(--ink);
-  border:2px solid var(--ink);box-shadow:0 4px 0 var(--desk-edge);transition:transform .15s ease,box-shadow .15s ease}
-.social:hover{transform:translateY(-2px);box-shadow:0 6px 0 var(--desk-edge)}
-.social:active{transform:translateY(2px);box-shadow:0 2px 0 var(--desk-edge)}
-.social.s-facebook{background:#1877f2;color:#fff}
+/* social */
+.socials{list-style:none;margin:30px 0 0;padding:0;display:flex;justify-content:center;gap:14px}
+.social{display:grid;place-items:center;width:54px;height:54px;border-radius:6px;background:rgba(11,8,7,.78);color:var(--brass-lt);border:1px solid var(--brass-dk);transition:border-color .15s ease,background-color .15s ease}
+.social:hover{border-color:var(--brass-lt);background:#2a190f}
 
-footer{background:var(--desk);border-top:6px solid var(--desk-edge);padding:24px 16px 20px;font-size:.92rem;text-align:center}
-footer a{color:inherit}
-.contact h2{font:700 1rem/1.2 var(--head);margin:0 0 8px}
-.contact ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;justify-content:center;gap:6px 22px}
-.contact a{display:inline-flex;align-items:center;gap:8px;text-decoration:none;font-weight:600;min-height:32px}
+footer{background:rgba(6,4,4,.92);border-top:1px solid var(--brass-dk);padding:26px 16px 24px;text-align:center}
+.contact h2{font:600 1.05rem/1.2 var(--title);letter-spacing:.03em;color:var(--brass);margin:0 0 8px}
+.contact ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;justify-content:center;gap:4px 28px}
+.contact a{display:inline-flex;align-items:center;gap:9px;text-decoration:none;min-height:40px}
+.contact a svg{color:var(--brass)}
 .contact a:hover{text-decoration:underline}
-.legal{margin:16px auto 0;padding-top:12px;border-top:1px solid rgba(43,38,34,.18);max-width:520px;font-size:.82rem;color:var(--ink-soft)}
+.legal{margin:12px auto 0;font-size:1rem;color:var(--sand)}
 .legal p{margin:0}
-.legal nav{display:flex;justify-content:center;gap:18px;margin-bottom:4px}
+.legal nav{display:flex;flex-wrap:wrap;justify-content:center;gap:4px 20px;margin-bottom:4px}
 
-@media (prefers-reduced-motion:reduce){.link,.social{transition:none}}
+@media (max-width:480px){
+  .scene::after{background:linear-gradient(rgba(11,8,7,.72),rgba(11,8,7,.6) 45%,rgba(11,8,7,.88))}
+  main{padding-top:36px}
+  .link{gap:14px;padding:13px 14px 13px 13px;min-height:102px}
+  .chip{width:76px;height:76px}
+  .link.soon .chip{height:58px}
+  .label{font-size:1rem}.link.feature .label{font-size:1.08rem}
+  .link.soon{flex-wrap:nowrap}
+  .arrow{display:none}
+}
+@media (prefers-reduced-motion:reduce){.link,.link::before,.social{transition:none}}
 </style>
 <!-- Meta Pixel Code -->
 <script>
@@ -132,9 +140,10 @@ src="https://www.facebook.com/tr?id=2889180588007360&ev=PageView&noscript=1"
 <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-5RT7NWQV"
 height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <!-- End Google Tag Manager (noscript) -->
+<div class="scene" aria-hidden="true"></div>
 <main>
   <header class="me">
-    <div class="avatar"><img src="{{ c.brand.logo }}" alt="" width="96" height="96"></div>
+    <div class="avatar"><img src="{{ c.brand.logo }}" alt="" width="104" height="104"></div>
     <h1>{{ c.brand.name | escape }}</h1>
     {%- if h.bio %}<p class="bio">{{ h.bio | escape }}</p>{% endif %}
   </header>
@@ -148,12 +157,12 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     {%- capture cls -%}link{% if forloop.first %} feature{% endif %}{% unless has_url %} soon{% endunless %}{%- endcapture -%}
     {%- capture inner -%}
       {%- if l.image and l.image != "" -%}
-        <span class="chip pic"><img src="{{ l.image }}" alt="" width="66" height="66" loading="lazy"></span>
+        <span class="chip pic"><img src="{{ l.image }}" alt="" width="84" height="84"></span>
       {%- else -%}
         <span class="chip ic-{{ l.icon }}" aria-hidden="true">
         {%- case l.icon -%}
           {%- when "kickstarter" -%}<svg width="22" height="22" viewBox="0 0 24 24"><path fill="currentColor" d="M7 3h4v6.2L15.4 3H20l-5.6 8.3L20 21h-4.7L11 13.6V21H7V3Z"/></svg>
-          {%- when "controller" -%}<svg width="30" height="30" viewBox="0 0 24 24" fill="currentColor"><path d="M7.2 6.5h9.6a5.2 5.2 0 0 1 5.1 6.3l-.8 3.9a2.4 2.4 0 0 1-4.2 1.1l-2.3-2.7H9.4l-2.3 2.7a2.4 2.4 0 0 1-4.2-1.1l-.8-3.9a5.2 5.2 0 0 1 5.1-6.3Zm-.6 3.3v1.5H5.1v1.6h1.5v1.5h1.6v-1.5h1.5v-1.6H8.2V9.8H6.6Z"/><circle cx="16.4" cy="10.6" r="1.15" fill="var(--plum)"/><circle cx="18.6" cy="12.9" r="1.15" fill="var(--plum)"/></svg>
+          {%- when "controller" -%}<svg width="30" height="30" viewBox="0 0 24 24" fill="currentColor"><path d="M7.2 6.5h9.6a5.2 5.2 0 0 1 5.1 6.3l-.8 3.9a2.4 2.4 0 0 1-4.2 1.1l-2.3-2.7H9.4l-2.3 2.7a2.4 2.4 0 0 1-4.2-1.1l-.8-3.9a5.2 5.2 0 0 1 5.1-6.3Zm-.6 3.3v1.5H5.1v1.6h1.5v1.5h1.6v-1.5h1.5v-1.6H8.2V9.8H6.6Z"/><circle cx="16.4" cy="10.6" r="1.15" fill="#0e0a09"/><circle cx="18.6" cy="12.9" r="1.15" fill="#0e0a09"/></svg>
           {%- when "play" -%}<svg width="22" height="22" viewBox="0 0 24 24"><path fill="currentColor" d="M8 5v14l11-7L8 5Z"/></svg>
           {%- when "blog" -%}<svg width="22" height="22" viewBox="0 0 24 24"><path fill="currentColor" d="M5 3h10l4 4v14H5V3Zm9 1.5V8h3.5L14 4.5ZM8 11v1.6h8V11H8Zm0 3.2v1.6h8v-1.6H8Zm0 3.2V19h5v-1.6H8Z"/></svg>
           {%- when "tiktok" -%}<svg width="22" height="22" viewBox="0 0 24 24"><path fill="currentColor" d="M16.6 3c.3 2.2 1.6 3.7 3.9 3.9v3.2c-1.4.1-2.7-.3-3.9-1.1v5.9c0 3.9-3.3 6.4-6.9 5.6-4.4-1-5.7-6.7-2-9.2 1.1-.7 2.4-1 3.8-.8v3.3c-.6-.2-1.3-.2-1.9.1-1.5.7-1.3 3.1.4 3.5 1.4.4 3-.6 3-2.4V3h3.6Z"/></svg>
