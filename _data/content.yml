@@ -115,6 +115,10 @@ seo:
 home:
   bio: Games and apps by Matt Parker.
   links:
+    - label: Join the launch list
+      sublabel: Get an email the day Ad Valorem launches
+      url: /subscribe/
+      icon: email
     - label: Ad Valorem on Kickstarter
       sublabel: Launches Apr 6, 2027 · Tap Notify me
       url: https://www.kickstarter.com/projects/furthew/ad-valorem-a-real-estate-strategy-game
